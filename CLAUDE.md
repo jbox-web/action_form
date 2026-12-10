@@ -20,9 +20,9 @@ Use the project binstubs (never `bundle exec`).
 
 ### Testing across Rails versions
 
-The gem is tested against multiple Rails versions via [appraisal](https://github.com/thoughtbot/appraisal). Matrix defined in `Appraisals`; generated gemfiles live in `gemfiles/` (`rails_7.2`, `rails_8.0`, `rails_8.1`).
+The gem is tested against multiple Rails versions via [appraisal](https://github.com/thoughtbot/appraisal). Matrix defined in `Appraisals`; generated gemfiles live in `gemfiles/` (`rails_8.1`).
 
-- Run the suite for one Rails version: `BUNDLE_GEMFILE=gemfiles/rails_8.0.gemfile bin/rspec`
+- Run the suite for one Rails version: `BUNDLE_GEMFILE=gemfiles/rails_8.1.gemfile bin/rspec`
 - Regenerate gemfiles after editing `Appraisals`: `bin/appraisal install`
 
 CI (`.github/workflows/ci.yml`) runs Rubocop once, then the RSpec matrix across Ruby 3.2–4.0 × the three Rails gemfiles.
