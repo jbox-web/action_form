@@ -15,6 +15,12 @@ module ActionForm
     @external_validation_methods ||= []
   end
 
+  # Freezes the registry so that every Ractor can read it: nothing can be
+  # registered afterwards. JRuby and TruffleRuby have no Ractor.
+  def self.make_shareable!
+    Ractor.make_shareable(external_validation_methods) if defined?(Ractor)
+  end
+
   def self.rails_buggy?
     Rails.gem_version >= Gem::Version.new('7.0.3')
   end

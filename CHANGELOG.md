@@ -11,6 +11,8 @@
 * Add: `respond_to_missing?` so `respond_to?` is consistent with the DSL methods intercepted by `method_missing`
 * Docs: fix README DSL examples (use `attribute`, one per attribute — there is no plural `attributes` macro), document the jQuery requirement of `action_form.js`, fix typos
 * Client-side: anchor the `add_fields` insertion-template regex to a word boundary and drop a dead variable
+* Add: `ActionForm.make_shareable!`, run by Rails' `ractorize!`, which freezes `external_validation_methods` so that a non-main Ractor can read them
+* Fix: freeze the version string so that a non-main Ractor can read it
 
 ## 1.4.0 (2021-01-04)
 
