@@ -25,7 +25,7 @@ The gem is tested against multiple Rails versions via [appraisal](https://github
 - Run the suite for one Rails version: `BUNDLE_GEMFILE=gemfiles/rails_8.1.gemfile bin/rspec`
 - Regenerate gemfiles after editing `Appraisals`: `bin/appraisal install`
 
-CI (`.github/workflows/ci.yml`) runs Rubocop once, then the RSpec matrix across Ruby 3.2–4.0 × the three Rails gemfiles.
+CI (`.github/workflows/ci.yml`) runs Rubocop once, then the RSpec matrix across Ruby 3.2–4.1 × the three Rails gemfiles.
 
 ## Architecture
 
